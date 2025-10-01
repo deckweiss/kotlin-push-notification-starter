@@ -34,7 +34,7 @@ tasks.withType<KotlinCompile> {
 mavenPublishing {
   coordinates(
     groupId = "at.deckweiss",
-    artifactId = "email-starter",
+    artifactId = "push-notification-starter",
     version = packageVersion
   )
 
