@@ -1,3 +1,5 @@
+![Maven Central Version](https://img.shields.io/maven-central/v/at.deckweiss/push-notification-starter?style=flat&label=Maven%20Central)
+
 # Push Notification Starter
 
 This package uses `Firebase Cloud Messaging (FCM)` behind the scenes.
